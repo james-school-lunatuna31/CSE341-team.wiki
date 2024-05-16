@@ -128,8 +128,7 @@ Detailed use case diagrams and sequence diagrams.
 
 Use Case Diagram
 
-![](https://github.com/james-school-lunatuna31/CSE341-team/blob/james-school-lunatuna31-patch-1/Use%20Case%20Diagram)
-
+![](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Use%20Case%20Diagram)
 
 ### Appendix B
 API documentation for backend services.
