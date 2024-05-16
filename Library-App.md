@@ -127,8 +127,7 @@ HTTPS for secure communication between client and server.
 
 #### Use Case
 
-![](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Use%20case%20diagram.svg)
-
+![Use Case Diagram](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Use%20case%20diagram%20-%20Use%20Case.svg)
 ##### Checkout Process
 
 ![Checkout Process Sequence](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Sequence%20diagram%20-%20Checkout.svg)
