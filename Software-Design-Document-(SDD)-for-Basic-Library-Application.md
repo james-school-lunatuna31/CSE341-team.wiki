@@ -70,8 +70,7 @@ The database consists of five collections:
 - Checkout Date
 - Return By Date
 - Checked Out By User
-- Returned By Admin (if returned)
-- Pending Return
+- Returned By Admin (if returned, pending if in progress, and checkout out if the return has not started yet)
 
 ### 5.2 User Interface Design
 
@@ -104,8 +103,8 @@ The database consists of five collections:
 ## 6. Non-Functional Requirements
 
 ### 6.1 Performance
-- The system should handle up to 1000 concurrent users.
-- Response time for database queries should be under 2 seconds.
+- The system should handle lots of users, but we only will add about 10.
+- Response time for database is negligible given render deployment
 
 ### 6.2 Security
 - All user data must be encrypted in transit and at rest.
@@ -118,16 +117,15 @@ The database consists of five collections:
 ## 7. Implementation Plan
 
 ### 7.1 Development Tools
-- **Frontend**: HTML, CSS, JavaScript, React
+- **Frontend**: HTML, CSS, JavaScript
 - **Backend**: Node.js, Express
 - **Database**: MongoDB
 - **Authentication**: OAuth 2.0
 
 ### 7.2 Milestones
-1. **Week 1-2**: Set up project structure and database schema.
-2. **Week 3-4**: Implement user functionalities and basic UI.
-3. **Week 5-6**: Implement admin and publisher functionalities.
-4. **Week 7**: Testing, debugging, and deployment.
+1. **Week 5**: Set up project structure and database schema.
+2. **Week 6**: Implement user functionalities and basic UI.
+3. **Week 7**: Implement admin and publisher functionalities, testing, debugging, and deployment.
 
 ## 8. Glossary
 - **OAuth**: An open standard for access delegation commonly used as a way to grant websites or applications limited access to user information.
