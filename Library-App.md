@@ -124,7 +124,6 @@ HTTPS for secure communication between client and server.
 
 ## 9. Appendices
 ### Appendix A
-Detailed use case diagrams and sequence diagrams.
 
 #### Use Case
 
