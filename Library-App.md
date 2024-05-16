@@ -134,8 +134,7 @@ HTTPS for secure communication between client and server.
 ![Checkout Process Sequence](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Sequence%20diagram%20-%20Checkout.svg)
 
 #### OAuth Process
-
-![OAuth Process](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Sequence%20diagram%20-%20OAuth%20Process.svg)
+![OAuth Sequence](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Use%20case%20diagram%20-%20OAuth%20Process.svg)
 
 ### Appendix B
 API documentation for backend services.
