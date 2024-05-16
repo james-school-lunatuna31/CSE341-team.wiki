@@ -126,5 +126,10 @@ HTTPS for secure communication between client and server.
 ### Appendix A
 Detailed use case diagrams and sequence diagrams.
 
+Use Case Diagram
+
+![](https://github.com/james-school-lunatuna31/CSE341-team/blob/main/Use%20case%20diagram.svg)
+
+
 ### Appendix B
 API documentation for backend services.
